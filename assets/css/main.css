@@ -1241,3 +1241,9 @@ body { background: var(--white); color: var(--ink); }
 .give-beyond-grid h3 { margin: 13px 0 8px; font-size: 1.18rem; }
 .give-beyond-grid p { color: var(--ink-soft); font-size: .88rem; }
 @media(max-width:768px) { .give-beyond-grid { grid-template-columns: 1fr; } }
+/* Founder portrait: a focused crop of the supplied high-resolution photograph. */
+.founder-image-wrap { overflow: hidden; background: #eef5e9; }
+.founder-image-wrap img.founder-photo { height: 470px; object-position: center top; object-fit: cover; }
+@media (max-width: 768px) {
+  .founder-image-wrap img.founder-photo { height: clamp(320px, 82vw, 430px); width: 100%; }
+}
